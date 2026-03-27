@@ -1,0 +1,5 @@
+# Ignore ONLY the root ebaz4205 folder
+/ebaz4205/
+
+# But allow any ebaz4205 folder inside export
+!/export/**/ebaz4205/
